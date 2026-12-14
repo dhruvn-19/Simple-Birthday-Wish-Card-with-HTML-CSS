@@ -1,0 +1,130 @@
+body {
+    font-family: "Happy Monkey", sans-serif;
+    text-align: center;
+    background: linear-gradient(purple,gold)
+    
+}
+#myimage{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 6px solid goldenrod;
+    margin-bottom: 10px;
+}
+h1, h2, h3, h4, p{
+    text-shadow: 0px 0px 4px black;
+    color: white;
+}
+#bday-age{
+    background: purple;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 5px 0 10px 0;
+}
+#bday-date{
+    background: purple;
+    padding: 10px;
+    border-radius: 5px;
+    margin: 0;
+}
+#header{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.gift-section1{
+    margin-top: 80px;
+}
+.gift1-img {
+    width: 400px;
+    height: 400px;
+    margin: 0 auto;
+    background-image: url("gift.png");
+    background-size: cover;
+    filter: drop-shadow(0 0 5px white) drop-shadow(0 0 5px white);
+}
+.gift1-img:hover{
+    background-image: url("BirthdayWish.gif");
+}
+.gift-title {
+    margin-bottom: 10px;
+}
+.gift-hint {
+    margin-top: 0;
+}
+/* Gift Box Section 2*/
+
+.gift-section2{
+    margin-top: 80px;
+}
+.gift2-img {
+    width: 400px;
+    height: 400px;
+    margin: 0 auto;
+    background-image: url("gift.png");
+    background-size: cover;
+    filter: drop-shadow(0 0 5px white) drop-shadow(0 0 5px white);
+}
+.gift2-img:hover{
+    background-image: url("Excited.gif");
+}
+.gift-title2 {
+    margin-bottom: 10px;
+}
+
+/* Gift Box Section 3 */
+
+.gift-section3{
+    margin-top: 80px;
+}
+.gift3-img {
+    width: 400px;
+    height: 400px;
+    margin: 0 auto;
+    background-image: url("gift.png");
+    background-size: contain;
+    filter: drop-shadow(0 0 5px white) drop-shadow(0 0 5px white);
+}
+.gift3-img:hover{
+    background-image: url("Genius.gif");
+}
+.gift-title3 {
+    margin-bottom: 10px;
+}
+
+/* Gift Box Section 4 */
+
+.gift-section4{
+    margin-top: 80px;
+}
+.gift4-img {
+    width: 400px;
+    height: 400px;
+    margin: 0 auto;
+    background-image: url("gift.png");
+    background-size: cover;
+    filter: drop-shadow(0 0 5px white) drop-shadow(0 0 5px white);
+}
+.gift4-img:hover{
+    background-image: url("IronMan.gif");
+}
+.gift-title4 {
+    margin-bottom: 10px;
+}
+
+/* Cheers Section */
+
+.cheers{
+    margin-top: 80px;
+}
+#gift-img-cheers {
+    height: 200px;
+    margin: 0 auto;
+    background-image: url("gift.png");
+    background-size: 100% 100%;
+    filter: drop-shadow(0 0 5px white) drop-shadow(0 0 5px white);
+}
+#gift-img-cheers:hover {
+    background-image: url(Cheers\ GIF.gif);
+}
