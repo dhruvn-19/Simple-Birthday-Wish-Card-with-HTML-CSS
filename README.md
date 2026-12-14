@@ -42,10 +42,6 @@ An internet connection is needed to load the Google Font.
 - Change the name, age and date in `birthdaywish.html`.
 - Change colors in `birthdaywish.css`, for example `background` on `body`.
 
-## 🌐 Live Demo
-
-[View the live page](https://dhruvn-19.github.io/Simple-Birthday-Wish-Card-with-HTML-CSS/)
-
 ## 📚 What I Learned
 
 - Styling with classes and ids
